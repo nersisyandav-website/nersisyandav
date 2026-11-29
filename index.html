@@ -7,7 +7,7 @@
 <meta name="description" content="Davit Nersisyan is a documentary and art photographer based in Yerevan, Armenia, working on long-term projects and photographing nightlife and events. ICP graduate, IMA next Grand Prix 2021, Prince Claus Seed Award 2024.">
 <meta property="og:title" content="Davit Nersisyan — Documentary Photographer, Armenia">
 <meta property="og:description" content="Documentary and art photographer based in Yerevan, Armenia. Available for editorial, documentary and event commissions.">
-<meta property="og:image" content="https://nersisyandav.github.io/new/assets/img001.jpg">
+<meta property="og:image" content="https://nersisyandav-website.github.io/nersisyandav/assets/img001.jpg">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
 {
@@ -16,13 +16,20 @@
   "name": "Davit Nersisyan",
   "jobTitle": "Documentary photographer",
   "description": "Documentary and art photographer based in Yerevan, Armenia, working on long-term projects, nightlife and event photography.",
-  "url": "https://nersisyandav.github.io/new/",
+  "url": "https://nersisyandav-website.github.io/nersisyandav/",
   "email": "mailto:nersisyandav@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Yerevan", "addressCountry": "AM" },
   "alumniOf": { "@type": "EducationalOrganization", "name": "International Center of Photography", "address": "New York" },
   "award": ["IMA next Grand Prix 2021", "Prince Claus Seed Award 2024"],
   "knowsAbout": ["Documentary photography", "Nightlife and club photography", "Event photography", "Visual perception", "Archive and memory"],
-  "sameAs": ["https://www.instagram.com/nersisyandav/"]
+  "sameAs": ["https://www.instagram.com/nersisyandav/", "https://evnreport.com/author/davit-nersisyan-mirzoyan-library/"],
+  "subjectOf": [
+    { "@type": "Article", "headline": "Choir in the Dark", "publisher": { "@type": "Organization", "name": "EVN Report" }, "url": "https://old.evnreport.com/arts-and-culture/choir-in-the-dark" },
+    { "@type": "Article", "headline": "About the Alternative World of Spaces Between Objects", "publisher": { "@type": "Organization", "name": "EVN Report" }, "url": "https://old.evnreport.com/arts-and-culture/about-the-alternative-world-of-spaces-between-objects" },
+    { "@type": "Article", "headline": "Where Shame Unravels: A Night in Yerevan’s Techno Scene", "publisher": { "@type": "Organization", "name": "EVN Report" }, "url": "https://evnreport.com/lifestyle/a-night-in-yerevans-techno-scene/" },
+    { "@type": "Article", "headline": "Iranian Creatives Finding Form in Armenia", "publisher": { "@type": "Organization", "name": "EVN Report" }, "url": "https://evnreport.com/lifestyle/iranian-creatives-finding-form-in-armenia/" },
+    { "@type": "Article", "headline": "Mit dem inneren Auge sehen", "publisher": { "@type": "Organization", "name": "ReVue" }, "url": "https://www.re-vue.org/beitrag/im-kopf-davit-nersisyan-mit-dem-inneren-auge-sehen" }
+  ]
 }
 </script>
 <style>
@@ -413,6 +420,11 @@
     line-height: 1.85;
   }
   .cv-body p + p { margin-top: 14px; }
+  .cv-body a {
+    color: var(--dark);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(162,164,162,0.45);
+  }
 
   /* right column: photo on top, contacts below */
   .cv-right {
@@ -604,7 +616,7 @@
         <div class="cv-body">
           <p>I am Davit Nersisyan, a documentary and art photographer based in Yerevan, Armenia. I graduated from the <strong>International Center of Photography</strong> in New York and work on long-term projects. That experience taught me to see images not only as aesthetic objects but as a way to communicate within a constantly evolving visual culture. I have worked as a librarian, an educator and a freelance photographer, always focused on carrying emotion through the medium and beyond it.</p>
           <p>My work focuses on people and stories that often fall outside mainstream narratives. I collaborate closely with the people I photograph, building relationships that let their voices and experiences guide the work. Over time I began developing multi-chapter projects that combine photography, personal archives, video and writing, at the intersection with contemporary technologies. One of them, <em>Blinds</em>, explores the sensory world of people with visual disabilities. It received the <strong>IMA next Grand Prix (2021)</strong> and the <strong>Prince Claus Seed Award (2024)</strong>.</p>
-          <p>Alongside my projects I photograph nightlife, clubs and live music. My work has been published by EVN Report and Salt. I am available for editorial, documentary and event commissions in Armenia and abroad: <a href="mailto:nersisyandav@gmail.com">nersisyandav@gmail.com</a></p>
+          <p>Alongside my projects I photograph nightlife, clubs and live music. My work has been published by EVN Report (<a href="https://old.evnreport.com/arts-and-culture/choir-in-the-dark" target="_blank">Choir in the Dark</a>, <a href="https://old.evnreport.com/arts-and-culture/about-the-alternative-world-of-spaces-between-objects" target="_blank">Spaces Between Objects</a>), its Salt magazine (<a href="https://evnreport.com/lifestyle/a-night-in-yerevans-techno-scene/" target="_blank">Where Shame Unravels</a>, <a href="https://evnreport.com/lifestyle/iranian-creatives-finding-form-in-armenia/" target="_blank">Iranian Creatives Finding Form in Armenia</a>) and ReVue (<a href="https://www.re-vue.org/beitrag/im-kopf-davit-nersisyan-mit-dem-inneren-auge-sehen" target="_blank">Mit dem inneren Auge sehen</a>). I am available for editorial, documentary and event commissions in Armenia and abroad: <a href="mailto:nersisyandav@gmail.com">nersisyandav@gmail.com</a></p>
         </div>
       </div>
 
@@ -649,32 +661,34 @@ let lbImages = [], lbIndex = 0;
 const landingBg = document.getElementById('landing-bg');
 const landingImg = document.createElement('img');
 landingImg.src = 'assets/img001.jpg';
+landingImg.alt = 'Black and white photo of an old metal boat pulled up on a pebble shore, waves behind it';
 landingImg.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;';
 landingBg.appendChild(landingImg);
 
 
 /* ── BLINDS grid (real images) ── */
+/* To add alt text to a photo, add alt:'...' to its line, e.g. {src:'assets/img002.jpg',ratio:1.4994,span:1,alt:'Blind choir member singing'} */
 const blindsGrid = document.getElementById('blinds-grid');
 const blindsData = [
-  {src:'assets/img002.jpg',ratio:1.4994,span:1},
-  {src:'assets/img003.jpg',ratio:1.4997,span:1},
-  {src:'assets/img004.jpg',ratio:1.4997,span:2},
-  {src:'assets/img005.jpg',ratio:0.6668,span:1},
-  {src:'assets/img006.jpg',ratio:1.4997,span:1},
-  {src:'assets/img007.jpg',ratio:1.499,span:2},
-  {src:'assets/img008.jpg',ratio:1.4997,span:1},
-  {src:'assets/img009.jpg',ratio:1.5007,span:1},
-  {src:'assets/img010.jpg',ratio:1.4997,span:1},
-  {src:'assets/img011.jpg',ratio:1.4989,span:2},
-  {src:'assets/img012.jpg',ratio:1.5097,span:1},
-  {src:'assets/img013.jpg',ratio:2.2248,span:1},
-  {src:'assets/img014.jpg',ratio:2.2248,span:2},
-  {src:'assets/img015.jpg',ratio:2.2248,span:1},
-  {src:'assets/img016.jpg',ratio:1.5102,span:1},
-  {src:'assets/img017.jpg',ratio:1.4989,span:1},
-  {src:'assets/img018.jpg',ratio:0.6287,span:2},
-  {src:'assets/img019.jpg',ratio:1.5102,span:1},
-  {src:'assets/img020.jpg',ratio:1.4997,span:1},
+  {src:'assets/img002.jpg',ratio:1.4994,span:1,alt:'Black and white: a man in a cap at the bottom of a wide cloudy sky, holding up a small object'},
+  {src:'assets/img003.jpg',ratio:1.4997,span:1,alt:'An older man in a white shirt holds a blue object close to his face, his reflection in a glass partition beside him'},
+  {src:'assets/img004.jpg',ratio:1.4997,span:2,alt:'Close-up of a magnifying lens on a reading device, lit blue in the dark'},
+  {src:'assets/img005.jpg',ratio:0.6668,span:1,alt:'Abstract blurred shape in pale blue light on a dark background'},
+  {src:'assets/img006.jpg',ratio:1.4997,span:1,alt:'Black and white relief of a face pressed into a textured surface, as if felt by touch'},
+  {src:'assets/img007.jpg',ratio:1.499,span:2,alt:'Two people hold up a sheet of clear film with dark stains against a bright window'},
+  {src:'assets/img008.jpg',ratio:1.4997,span:1,alt:'Extreme close-up of an older man\'s closed eye, light falling across his face'},
+  {src:'assets/img009.jpg',ratio:1.5007,span:1,alt:'Black and white: a small white ball alone on a wide grey field'},
+  {src:'assets/img010.jpg',ratio:1.4997,span:1,alt:'Black and white silhouettes of people in a field under a bright cloudy sky, one swinging a stick'},
+  {src:'assets/img011.jpg',ratio:1.4989,span:2,alt:'A boy in a bright green shirt among dry grass, facing a dark rock face in pink-tinted hills'},
+  {src:'assets/img012.jpg',ratio:1.5097,span:1,alt:'Black and white: two women seated side by side, one reading a braille page with her fingers, the other holding a page to her face'},
+  {src:'assets/img013.jpg',ratio:2.2248,span:1,alt:'A man at a table in his living room; beside the photo, his pencil drawing of the room\'s layout'},
+  {src:'assets/img014.jpg',ratio:2.2248,span:2,alt:'A man sitting on a bed in a sunlit room; beside the photo, his pencil drawing of the room'},
+  {src:'assets/img015.jpg',ratio:2.2248,span:1,alt:'A man in dark glasses at a dining table in a room with a piano and carpets; beside it, his pencil drawing of the room'},
+  {src:'assets/img016.jpg',ratio:1.5102,span:1,alt:'Black and white classroom: children at separate desks, drawings on the walls'},
+  {src:'assets/img017.jpg',ratio:1.4989,span:1,alt:'A woman in a blue jacket and scarf looks at the camera, a purple circle drawn above her head'},
+  {src:'assets/img018.jpg',ratio:0.6287,span:2,alt:'Blurred black and white photo of a girl in a patterned dress, her face out of focus'},
+  {src:'assets/img019.jpg',ratio:1.5102,span:1,alt:'Black and white: a girl presses her cheek to a boy\'s face as he sits at a school desk'},
+  {src:'assets/img020.jpg',ratio:1.4997,span:1,alt:'An older man holds a small orange toy car close to his chest with both hands'},
 ];
 
 blindsData.forEach((d, i) => {
@@ -699,7 +713,7 @@ blindsData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = '';
+  img.src = d.src; img.alt = d.alt || '';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.blinds.length;
@@ -711,26 +725,26 @@ blindsData.forEach((d, i) => {
 /* ── GALLERY grid (real images) ── */
 const galleryGrid = document.getElementById('gallery-grid');
 const galleryData = [
-  {src:'assets/img022.jpg',ratio:0.6631,span:2},
-  {src:'assets/img023.jpg',ratio:0.6631,span:1},
-  {src:'assets/img024.jpg',ratio:1.508,span:1},
-  {src:'assets/img025.jpg',ratio:1.508,span:1},
-  {src:'assets/img026.jpg',ratio:1.508,span:1},
-  {src:'assets/img027.jpg',ratio:0.6631,span:2},
-  {src:'assets/img028.jpg',ratio:0.6631,span:1},
-  {src:'assets/img029.jpg',ratio:1.508,span:1},
-  {src:'assets/img030.jpg',ratio:0.6631,span:2},
-  {src:'assets/img031.jpg',ratio:0.6631,span:1},
-  {src:'assets/img032.jpg',ratio:1.518,span:1},
-  {src:'assets/img033.jpg',ratio:0.7519,span:1},
-  {src:'assets/img034.jpg',ratio:1.5109,span:1},
-  {src:'assets/img035.jpg',ratio:1.5109,span:2},
-  {src:'assets/img036.jpg',ratio:1.5123,span:1},
-  {src:'assets/img037.jpg',ratio:1.5106,span:1},
-  {src:'assets/img038.jpg',ratio:1.5198,span:1},
-  {src:'assets/img039.jpg',ratio:0.6637,span:2},
-  {src:'assets/img040.jpg',ratio:1.4995,span:1},
-  {src:'assets/img041.jpg',ratio:0.6669,span:1},
+  {src:'assets/img022.jpg',ratio:0.6631,span:2,alt:'Black and white street: men sitting on steps along a steep sidewalk below a stone building'},
+  {src:'assets/img023.jpg',ratio:0.6631,span:1,alt:'Black and white portrait of an older man with a moustache in a straw cowboy hat'},
+  {src:'assets/img024.jpg',ratio:1.508,span:1,alt:'Black and white city street with classical stone buildings, columns and a church spire'},
+  {src:'assets/img025.jpg',ratio:1.508,span:1,alt:'Black and white: two cars under fabric covers, glowing in the dark'},
+  {src:'assets/img026.jpg',ratio:1.508,span:1,alt:'Black and white: a restaurant window with table number 16, a woman at the table behind the curtains'},
+  {src:'assets/img027.jpg',ratio:0.6631,span:2,alt:'Black and white: boys playing in a narrow street beside a high stone wall'},
+  {src:'assets/img028.jpg',ratio:0.6631,span:1,alt:'Black and white profile of an old woman with long white hair against a dark background'},
+  {src:'assets/img029.jpg',ratio:1.508,span:1,alt:'Black and white: a ferry\'s snack counter, men behind the glass, the water and the city beyond'},
+  {src:'assets/img030.jpg',ratio:0.6631,span:2,alt:'Black and white: rows of white dresses with veils hanging in a shop'},
+  {src:'assets/img031.jpg',ratio:0.6631,span:1,alt:'Black and white: children playing football on an empty court, a man sitting in the corner'},
+  {src:'assets/img032.jpg',ratio:1.518,span:1,alt:'Black and white: soldiers in helmets on an armoured vehicle marked 01 at night'},
+  {src:'assets/img033.jpg',ratio:0.7519,span:1,alt:'Black and white abstract: an escalator railing over splashes of light on tiles'},
+  {src:'assets/img034.jpg',ratio:1.5109,span:1,alt:'Black and white: a woman in a polka-dot dress on a bridge, holding a small child'},
+  {src:'assets/img035.jpg',ratio:1.5109,span:2,alt:'Black and white: men stirring large steaming cooking pots outdoors with long poles'},
+  {src:'assets/img036.jpg',ratio:1.5123,span:1,alt:'Black and white: a long-haired man in a biker vest holds a baby while a tattooed woman leans in'},
+  {src:'assets/img037.jpg',ratio:1.5106,span:1,alt:'Dancers rehearsing on a dark stage beside a pale curtain'},
+  {src:'assets/img038.jpg',ratio:1.5198,span:1,alt:'Black and white: an older man holding a water bottle by railway tracks, another man bending to cross them'},
+  {src:'assets/img039.jpg',ratio:0.6637,span:2,alt:'Black and white: a man walks down a street in falling snow, a plastic bag in his hand'},
+  {src:'assets/img040.jpg',ratio:1.4995,span:1,alt:'Black and white: two older people at a table in a busy diner, one on the phone'},
+  {src:'assets/img041.jpg',ratio:0.6669,span:1,alt:'Black and white: a woman in black on the phone walks past a stone building carrying a wrapped bouquet'},
 ];
 
 galleryData.forEach((d, i) => {
@@ -739,7 +753,7 @@ galleryData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = '';
+  img.src = d.src; img.alt = d.alt || '';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.gallery.length;
@@ -751,11 +765,11 @@ galleryData.forEach((d, i) => {
 /* ── PUBLICATIONS ── */
 const pubScroll = document.getElementById('pub-scroll');
 const pubsData = [
-  {src:'assets/img042.jpg',ratio:0.8007,label:'Mit dem inneren Auge sehen',url:'#'},
-  {src:'assets/img043.jpg',ratio:0.8007,label:'Salt — Iranian Creatives Finding Form in Armenia',url:'#'},
-  {src:'assets/img044.jpg',ratio:0.8007,label:'Salt — Where Shame Unravels',url:'#'},
-  {src:'assets/img045.jpg',ratio:0.8007,label:'EVN Report — Choir in the Dark',url:'#'},
-  {src:'assets/img046.jpg',ratio:0.8007,label:'EVN Report — About the Alternative World of Spaces Between Objects',url:'#'},
+  {src:'assets/img042.jpg',ratio:0.8007,label:'ReVue — Mit dem inneren Auge sehen',url:'https://www.re-vue.org/beitrag/im-kopf-davit-nersisyan-mit-dem-inneren-auge-sehen'},
+  {src:'assets/img043.jpg',ratio:0.8007,label:'Salt — Iranian Creatives Finding Form in Armenia',url:'https://evnreport.com/lifestyle/iranian-creatives-finding-form-in-armenia/'},
+  {src:'assets/img044.jpg',ratio:0.8007,label:'Salt — Where Shame Unravels',url:'https://evnreport.com/lifestyle/a-night-in-yerevans-techno-scene/'},
+  {src:'assets/img045.jpg',ratio:0.8007,label:'EVN Report — Choir in the Dark',url:'https://old.evnreport.com/arts-and-culture/choir-in-the-dark'},
+  {src:'assets/img046.jpg',ratio:0.8007,label:'EVN Report — About the Alternative World of Spaces Between Objects',url:'https://old.evnreport.com/arts-and-culture/about-the-alternative-world-of-spaces-between-objects'},
 ];
 
 function updatePubSpacer() {
@@ -870,26 +884,26 @@ document.addEventListener('keydown', e => {
 /* ── CLUBBING grid ── */
 const clubbingGrid = document.getElementById('clubbing-grid');
 const clubbingData = [
-  {src:'assets/img047.jpg',ratio:1.4997,span:1},
-  {src:'assets/img048.jpg',ratio:1.4993,span:1},
-  {src:'assets/img049.jpg',ratio:1.4997,span:2},
-  {src:'assets/img050.jpg',ratio:1.4997,span:1},
-  {src:'assets/img051.jpg',ratio:1.4997,span:1},
-  {src:'assets/img052.jpg',ratio:0.6668,span:1},
-  {src:'assets/img053.jpg',ratio:1.4997,span:2},
-  {src:'assets/img054.jpg',ratio:1.4997,span:1},
-  {src:'assets/img055.jpg',ratio:0.6668,span:1},
-  {src:'assets/img056.jpg',ratio:1.4997,span:1},
-  {src:'assets/img057.jpg',ratio:1.4997,span:1},
-  {src:'assets/img058.jpg',ratio:1.4997,span:2},
-  {src:'assets/img059.jpg',ratio:1.4997,span:1},
-  {src:'assets/img060.jpg',ratio:0.6668,span:1},
-  {src:'assets/img061.jpg',ratio:1.4997,span:1},
-  {src:'assets/img062.jpg',ratio:1.4997,span:2},
-  {src:'assets/img063.jpg',ratio:1.4997,span:1},
-  {src:'assets/img064.jpg',ratio:1.4997,span:1},
-  {src:'assets/img065.jpg',ratio:1.4997,span:1},
-  {src:'assets/img066.jpg',ratio:1.4997,span:1},
+  {src:'assets/img047.jpg',ratio:1.4997,span:1,alt:'Crowded dark dance floor, people dancing close, one holding up a phone'},
+  {src:'assets/img048.jpg',ratio:1.4993,span:1,alt:'A DJ lit in purple above a silhouetted crowd'},
+  {src:'assets/img049.jpg',ratio:1.4997,span:2,alt:'Blurred dancer with raised arms against a red screen'},
+  {src:'assets/img050.jpg',ratio:1.4997,span:1,alt:'A guitarist in a patterned shirt plays on a dark stage under red light'},
+  {src:'assets/img051.jpg',ratio:1.4997,span:1,alt:'Daytime gathering around an old white trailer in a field at the edge of town'},
+  {src:'assets/img052.jpg',ratio:0.6668,span:1,alt:'A person in a pointed hat in a narrow corridor lit red-orange'},
+  {src:'assets/img053.jpg',ratio:1.4997,span:2,alt:'A DJ behind the decks with a grid of white light behind her, the crowd in silhouette'},
+  {src:'assets/img054.jpg',ratio:1.4997,span:1,alt:'A DJ playing under large red neon lettering in a dark club'},
+  {src:'assets/img055.jpg',ratio:0.6668,span:1,alt:'Dancers silhouetted under blue and purple laser beams'},
+  {src:'assets/img056.jpg',ratio:1.4997,span:1,alt:'Black and white: blurred dancers moving in a dark club'},
+  {src:'assets/img057.jpg',ratio:1.4997,span:1,alt:'A DJ at the decks lit green, a glowing logo and skull projection behind him'},
+  {src:'assets/img058.jpg',ratio:1.4997,span:2,alt:'A dancer with a huge white wig and painted face in a dark crowd'},
+  {src:'assets/img059.jpg',ratio:1.4997,span:1,alt:'Silhouettes in front of a DJ booth with colourful projections'},
+  {src:'assets/img060.jpg',ratio:0.6668,span:1,alt:'A shaft of blue light over a crowd with raised hands'},
+  {src:'assets/img061.jpg',ratio:1.4997,span:1,alt:'A DJ at the mixer in red light and haze'},
+  {src:'assets/img062.jpg',ratio:1.4997,span:2,alt:'A dancer in green light beside a bright white beam'},
+  {src:'assets/img063.jpg',ratio:1.4997,span:1,alt:'A crowd raising hands toward a bright screen in green haze'},
+  {src:'assets/img064.jpg',ratio:1.4997,span:1,alt:'A woman with hoop earrings in a dark bar, a lit beer sign beside her'},
+  {src:'assets/img065.jpg',ratio:1.4997,span:1,alt:'Friends laughing together at a bar in warm red light'},
+  {src:'assets/img066.jpg',ratio:1.4997,span:1,alt:'A big dark crowd facing a distant stage in a large hall'},
 ];
 
 clubbingData.forEach((d, i) => {
@@ -898,7 +912,7 @@ clubbingData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = '';
+  img.src = d.src; img.alt = d.alt || '';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.clubbing.length;
