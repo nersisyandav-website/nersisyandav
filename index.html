@@ -9,6 +9,8 @@
 <meta property="og:description" content="Documentary and art photographer based in Yerevan, Armenia. Available for editorial, documentary and event commissions.">
 <meta property="og:image" content="https://nersisyandav-website.github.io/nersisyandav/assets/img001.jpg">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://nersisyandav-website.github.io/nersisyandav/">
+<link rel="canonical" href="https://nersisyandav-website.github.io/nersisyandav/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -705,7 +707,7 @@ blindsData.forEach((d, i) => {
     vitem.className = 'g-item video-tile';
     vitem.style.aspectRatio = '16/9';
     vitem.style.gridColumn = 'span 2';
-    vitem.innerHTML = '<div class=\'vid-thumb\' onclick=\'openVideo()\'><img src=\'assets/img021.png\' alt=\'Video\' style=\'width:100%;height:100%;object-fit:cover;display:block;\'><div class=\'vid-play\'>&#9654;</div></div>';
+    vitem.innerHTML = '<div class=\'vid-thumb\' onclick=\'openVideo()\'><img src=\'assets/img021.jpg\' alt=\'Video\' style=\'width:100%;height:100%;object-fit:cover;display:block;\'><div class=\'vid-play\'>&#9654;</div></div>';
     blindsGrid.appendChild(vitem);
   }
   const item = document.createElement('div');
@@ -713,7 +715,7 @@ blindsData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = d.alt || '';
+  img.src = d.src; img.alt = d.alt || ''; img.loading = 'lazy'; img.decoding = 'async';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.blinds.length;
@@ -753,7 +755,7 @@ galleryData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = d.alt || '';
+  img.src = d.src; img.alt = d.alt || ''; img.loading = 'lazy'; img.decoding = 'async';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.gallery.length;
@@ -798,7 +800,7 @@ pubsData.forEach((p, i) => {
   wrap.style.width = cardW + 'px';
   wrap.style.height = cardH + 'px';
   const img = document.createElement('img');
-  img.src = p.src; img.alt = p.label;
+  img.src = p.src; img.alt = p.label; img.loading = 'lazy'; img.decoding = 'async';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#f0f0ee;';
   wrap.appendChild(img);
   const cap = document.createElement('div');
@@ -912,7 +914,7 @@ clubbingData.forEach((d, i) => {
   item.style.aspectRatio = d.ratio;
   if (d.span === 2) item.style.gridColumn = 'span 2';
   const img = document.createElement('img');
-  img.src = d.src; img.alt = d.alt || '';
+  img.src = d.src; img.alt = d.alt || ''; img.loading = 'lazy'; img.decoding = 'async';
   img.style.cssText = 'width:100%;height:100%;object-fit:contain;display:block;background:#1a1a1a;';
   item.appendChild(img);
   const idx = allImages.clubbing.length;
