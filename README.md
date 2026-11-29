@@ -2,7 +2,7 @@
 
 Portfolio website of **Davit Nersisyan**, a documentary and art photographer based in Yerevan, Armenia.
 
-**Live site: https://nersisyandav-website.github.io/nersisyandav/**
+**Live site: https://nersisyandav.github.io/new
 
 Instagram: [@nersisyandav](https://www.instagram.com/nersisyandav/) · Contact: nersisyandav@gmail.com
 
