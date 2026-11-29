@@ -91,19 +91,26 @@
   }
   .nav-sidebar:hover .nav-panel { width: var(--nav-open); }
 
-  /* DN initials shown when collapsed */
+  /* Hamburger icon shown when collapsed */
   .nav-dn {
     position: absolute;
-    top: 16px;
+    top: 14px;
     left: 0;
     width: var(--strip);
-    text-align: center;
-    font-size: 12px;
-    letter-spacing: 0.06em;
-    color: var(--mid);
-    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 0;
     pointer-events: none;
     user-select: none;
+  }
+  .nav-dn span {
+    display: block;
+    width: 15px;
+    height: 1.5px;
+    background: var(--mid);
+    border-radius: 1px;
   }
   .nav-sidebar:hover .nav-dn { opacity: 0; }
 
@@ -197,12 +204,13 @@
   .landing-name {
     position: relative;
     z-index: 1;
-    font-size: 28px;
+    font-size: clamp(32px, 7vw, 120px);
     font-weight: 300;
     color: var(--off-white);
-    letter-spacing: 0.08em;
-    text-shadow: 0 1px 8px rgba(0,0,0,0.25);
+    letter-spacing: 0.06em;
+    text-shadow: 0 2px 16px rgba(0,0,0,0.4);
     cursor: pointer;
+    white-space: nowrap;
   }
   .landing-name:hover { opacity: 0.72; }
 
@@ -561,14 +569,14 @@
 
   <!-- SIDEBAR -->
   <div class="nav-sidebar">
-    <!-- Initials shown when collapsed -->
-    <div class="nav-dn">DN</div>
+    <!-- Hamburger icon -->
+    <div class="nav-dn"><span></span><span></span><span></span></div>
     <div class="nav-panel">
       <div class="nav-inner">
         <div class="nav-name" data-target="landing">Davit Nersisyan</div>
         <ul class="nav-menu">
           <li><a href="#" data-target="cv">\ Bio</a></li>
-          <li style="margin-top:10px"><span class="nav-category">Long-time projects</span></li>
+          <li style="margin-top:10px"><span class="nav-category">Long-term projects</span></li>
           <li class="nav-sub"><a href="#" data-target="blinds">\ Blinds</a></li>
           <li class="nav-sub"><a href="#" data-target="clubbing">\ Clubbing</a></li>
           <li style="margin-top:10px"><a href="#" data-target="gallery">\ Gallery</a></li>
@@ -906,6 +914,13 @@ const clubbingData = [
   {src:'assets/img064.jpg',ratio:1.4997,span:1,alt:'A woman with hoop earrings in a dark bar, a lit beer sign beside her'},
   {src:'assets/img065.jpg',ratio:1.4997,span:1,alt:'Friends laughing together at a bar in warm red light'},
   {src:'assets/img066.jpg',ratio:1.4997,span:1,alt:'A big dark crowd facing a distant stage in a large hall'},
+  {src:'assets/img067.jpg',ratio:1.4997,span:2,alt:'Seen from behind the DJ, a packed crowd in blue haze reaching toward the stage'},
+  {src:'assets/img068.jpg',ratio:1.5000,span:1,alt:'A woman with a short bob and sunglasses in a crowd, a white flower at the edge of the frame'},
+  {src:'assets/img069.jpg',ratio:1.5000,span:1,alt:'Two young people leaning their heads together in a dim, crowded room'},
+  {src:'assets/img070.jpg',ratio:0.6672,span:1,alt:'Two women seen from behind watching a DJ in deep red light'},
+  {src:'assets/img071.jpg',ratio:1.4997,span:2,alt:'An audience around a glowing red circular screen at a performance in an old industrial hall'},
+  {src:'assets/img072.jpg',ratio:1.4997,span:1,alt:'Black and white: two women laughing out of the darkness'},
+  {src:'assets/img073.jpg',ratio:0.6672,span:1,alt:'A long-exposure portrait of a man in glasses, his face blurred into several profiles'},
 ];
 
 clubbingData.forEach((d, i) => {
