@@ -688,7 +688,7 @@ const blindsData = [
   {src:'assets/img015.jpg',ratio:2.2248,span:1,alt:'A man in dark glasses at a dining table in a room with a piano and carpets; beside it, his pencil drawing of the room'},
   {src:'assets/img016.jpg',ratio:1.5102,span:1,alt:'Black and white classroom: children at separate desks, drawings on the walls'},
   {src:'assets/img017.jpg',ratio:1.4989,span:1,alt:'A woman in a blue jacket and scarf looks at the camera, a purple circle drawn above her head'},
-  {src:'assets/img018.jpg',ratio:0.6287,span:2,alt:'Blurred black and white photo of a girl in a patterned dress, her face out of focus'},
+  {src:'assets/img018.jpg',ratio:0.6287,span:1,alt:'Blurred black and white photo of a girl in a patterned dress, her face out of focus'},
   {src:'assets/img019.jpg',ratio:1.5102,span:1,alt:'Black and white: a girl presses her cheek to a boy\'s face as he sits at a school desk'},
   {src:'assets/img020.jpg',ratio:1.4997,span:1,alt:'An older man holds a small orange toy car close to his chest with both hands'},
 ];
@@ -698,7 +698,7 @@ blindsData.forEach((d, i) => {
   if (i === 6) {
     const textItem = document.createElement('div');
     textItem.className = 'g-item';
-    textItem.style.cssText = 'aspect-ratio:3/1;background:rgba(245,245,244,0.93);display:flex;align-items:center;justify-content:center;grid-column:span 2;cursor:default;';
+    textItem.style.cssText = 'background:rgba(245,245,244,0.93);display:flex;align-items:center;justify-content:center;grid-column:span 2;cursor:default;';
     textItem.innerHTML = '<div class="blinds-text-box" style="background:none;backdrop-filter:none;padding:28px 32px;"><p>With this project I explore how human vision works and I am making it through communication people with visually disabilities. I am interested in the edge of digital communications, how the eye works and the ways we see.</p></div>';
     blindsGrid.appendChild(textItem);
   }
